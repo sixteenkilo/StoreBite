@@ -1,0 +1,63 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE (общие настройки коммитим)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.zed
+.nova
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node
+node_modules/
+.pnpm-store/
+
+
+# --- client ---
+client/node_modules
+client/dist
+client/dist-ssr
+client/coverage
+client/*.local
+client/*.tsbuildinfo
+client/.eslintcache
+client/__screenshots__/
+client/*.timestamp-*-*.mjs
+client/cypress/videos/
+client/cypress/screenshots/
+
+# --- server (Laravel) ---
+server/vendor
+server/.env
+server/.env.backup
+server/.env.production
+server/.phpactor.json
+server/.phpunit.result.cache
+server/.phpunit.cache
+server/.codex
+server/.cursor
+server/auth.json
+server/public/build
+server/public/fonts-manifest.dev.json
+server/public/hot
+server/public/storage
+server/storage/*.key
+server/storage/pail
+server/_ide_helper.php
+server/Homestead.json
+server/Homestead.yaml

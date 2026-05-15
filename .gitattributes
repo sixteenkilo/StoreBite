@@ -5,6 +5,7 @@
 *.html diff=html
 *.md diff=markdown
 *.php diff=php
+*.vue linguist-language=Vue
 
 /.github export-ignore
 CHANGELOG.md export-ignore
