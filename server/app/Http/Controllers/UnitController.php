@@ -6,6 +6,7 @@ use App\Models\Unit;
 use App\Services\UnitService;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Http\Response;
 use Illuminate\Validation\Rule;
 
 class UnitController extends Controller
@@ -53,7 +54,7 @@ class UnitController extends Controller
     /**
      * Удалить единицу измерения.
      */
-    public function destroy(Unit $unit): JsonResponse
+    public function destroy(Unit $unit): Response
     {
         $this->unitService->delete($unit);
 
